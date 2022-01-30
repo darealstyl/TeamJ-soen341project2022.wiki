@@ -1,6 +1,8 @@
-Team Name/Number: Team J 
-Date: 01/26/2022
-***
+Group: Team J 
+
+Date: January 26, 2022
+
+Time: 5pm
 
 Chair: Carson Senthilkumar 
 
