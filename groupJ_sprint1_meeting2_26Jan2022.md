@@ -3,8 +3,11 @@ Date: 01/26/2022
 ***
 
 Chair: Carson Senthilkumar 
+
 Secretary: Haris Mahmood
-Participants: Jonah Ball, Jaskirat kaur, Louisa-Lina Meziane, Zachary Bruce, Wassim Nijaoui
+
+Participants: Jonah Ball, Jaskirat Kaur, Louisa-Lina Meziane, Zachary Bruce, Wassim Nijaoui
+
 Regrets: - None 
 
 Decision items:
