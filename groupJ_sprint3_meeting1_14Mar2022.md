@@ -26,16 +26,16 @@ Risk/Countermeasures
 * supposed to take something high risk and give a possible counter-measure (a measure to take in case of failure)
 
 2. Discussion of Sprint 3 guidelines
-Need to ask for more clarification regarding acceptance tests, counter-measures, Github activities
+   Need to ask for more clarification regarding acceptance tests, counter-measures, Github activities
 
 Decision: Louisa will ask for clarification during the next tutorial.
 
 3. Distribution of Sprint 3 tasks 
-Features to be considered for this Sprint:
-* Browsing for items
-* Managing user profile
-* Sellers posting new products
-The team will be split up into 3 smaller groups to work on each of these core features.
+   Features to be considered for this Sprint:
+   * Browsing for items
+   * Managing user profile
+   * Sellers posting new products
+   The team will be split up into 3 smaller groups to work on each of these core features.
 
 Decisions:
 * Front-end first needs to be completed for the seller add product page: Zack offers to complete. 
