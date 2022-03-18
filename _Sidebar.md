@@ -1,0 +1,12 @@
+[**Home**](https://github.com/darealstyl/TeamJ-soen341project2022/wiki)
+
+**Sprint 1**
+* [Meeting 1 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint1_meeting1_20Jan2022)
+* [Meeting 2 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint1_meeting2_26Jan2022)
+* [Meeting 3 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint1_meeting3_29Jan2022)
+
+**Sprint 2**
+* [Meeting 1 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint2_meeting1_08Feb2022)
+
+**Sprint 3**
+* [Meeting 1 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint3_meeting1_14Mar2022)
