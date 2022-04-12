@@ -1,0 +1,1 @@
+Acceptance tests for core feature number 2, adding items to the shopping cart.
