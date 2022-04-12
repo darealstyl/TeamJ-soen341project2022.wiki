@@ -15,3 +15,9 @@
 **Sprint 4**
 * [Meeting 1 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint4_meeting1_04Apr2022)
 * [Meeting 2 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint4_meeting2_09Apr2022)
+
+**Core Feature Acceptances Tests**
+1. [Browsing for available items](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_browsing)
+2. [Adding items to the shopping cart](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_cart)
+3. [Sellers listing products on the application](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_sellers)
+4. [Managing your profile](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_profile)
