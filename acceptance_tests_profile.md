@@ -1,0 +1,1 @@
+Acceptance tests for core feature number 4, managing your profile.
