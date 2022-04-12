@@ -23,4 +23,4 @@
 4. [Managing your profile](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Managing-your-profile)
 5. [Signing up for an account](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Signing-up-for-an-account)
 6. [Signing in to an account]()
-7. [Reviewing a product](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Reviewing-a-product)
+7. [Reviewing a product](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Reviewing-a-product)
