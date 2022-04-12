@@ -1,0 +1,1 @@
+Acceptance tests for core feature 3, sellers listing products for sale on the application.
