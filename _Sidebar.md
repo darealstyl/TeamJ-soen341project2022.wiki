@@ -18,6 +18,6 @@
 
 **Core Feature Acceptances Tests**
 1. [Browsing for available items](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Browsing-for-available-items)
-2. [Adding items to the shopping cart](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_cart)
+2. [Adding items to the shopping cart](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Adding-items-to-the-shopping-cart)
 3. [Sellers listing products on the application](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_sellers)
 4. [Managing your profile](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_profile)
