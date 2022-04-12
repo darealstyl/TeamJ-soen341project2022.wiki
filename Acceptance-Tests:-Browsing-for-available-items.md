@@ -1,6 +1,6 @@
 # **Acceptance tests for core feature number 1, browsing for available items.**
 
-## Success:
+## Success cases:
 1. From the Browsing Page, the user clicks on a product card.
    - Expected output: The user is redirected to that product's Product Page.
 
@@ -10,7 +10,7 @@
 3. From the Browsing Page, the user enters a query into the search bar and presses the 'Search' button.
    - Expected output: The user will be shown products whose Name, Category or Brand matches the search query (if any exist).
 
-## Failure:
+## Failure cases:
 1. From the Browsing Page, the user clicks on a product card.
    - Output: The user is taken to the wrong product's Product Page.
 
