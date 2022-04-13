@@ -4,7 +4,7 @@
 1. The user enters the website and clicks the Sign Up page button.
    - Expected output: The user is redirected to the Sign Up page.
 
-2. The user provides the required information: first name, last name, email address, password, and password confirmation.
+2. The user provides the required information: first name, last name, email address, password, password confirmation, and whether they are signing up for a Seller or Buyer account.
 
 3. The user clicks the Sign Up button, and the entered information that they entered is valid.
      - Expected output: The user's registration request is received and their chosen account information is stored in the database of users.
