@@ -1,4 +1,4 @@
-# **Acceptance Tests: Selecting payment method**
+# **11. Acceptance Tests: Selecting payment method**
 
 ## Successful cases:
 **Option 1**
@@ -27,3 +27,5 @@
    - **Countermeasure**: Make entering payment information mandatory before being able to place the order.
 2. **Risk**: Security risk of payment processing.
    - **Countermeasure**: Use a trusted payment processing service.
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Checkout)
