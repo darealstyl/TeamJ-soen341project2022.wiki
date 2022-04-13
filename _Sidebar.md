@@ -16,7 +16,7 @@
 * [Meeting 1 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint4_meeting1_04Apr2022)
 * [Meeting 2 Minutes](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/groupJ_sprint4_meeting2_09Apr2022)
 
-# **Acceptance Tests/Risks & Countermeasures**
+# **Acceptance Tests/<br/>Risks & Countermeasures**
 1. [Browsing for available items](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Browsing-for-available-items)
 2. [Adding items to the shopping cart](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Adding-items-to-the-shopping-cart)
 3. [Sellers listing products on the application](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-listing-products-in-their-inventory)
