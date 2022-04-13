@@ -27,4 +27,5 @@
 8. [Sellers editing products in their inventory](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-editing-products-in-their-inventory)
 9. [Sellers deleting products from their inventory](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-deleting-products-from-their-inventory)
 10. [Admin product list](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Admin-product-list)
-11. [Checkout](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Checkout) 
+11. [Selecting payment method](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Selecting-payment-method)
+12. [Checkout](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Checkout) 
