@@ -13,3 +13,7 @@
 **Option 2**
 1. The user attempts to leave a review on a product, but they have already left a review.
    - Expected output: The user is shown a message that they have already reviewed the product and are prevented from leaving another review.
+
+# **Risks/Countermeasures**
+1. **Risk**: A user leaving multiple reviews on a product could skew the rating to make it seem better/worse than it actually is.
+   - **Countermeasure**: The system will prevent unregistered users from leaving a review, and prevent an account from leaving more than 1 review.
