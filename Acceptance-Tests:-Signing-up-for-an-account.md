@@ -1,4 +1,4 @@
-# **Acceptance tests for feature: Signing up for an account.**
+# **5. Acceptance tests for feature: Signing up for an account.**
 
 ## Successful case:
 1. The user enters the website and clicks the Sign Up page button.
@@ -52,3 +52,5 @@
 
 2. **Risk**: Users trying to create multiple accounts with the same email address would cause inconsistencies with the website functionality.
    - **Countermeasure**: The system prompt will not allow the user to register with an email that is attached to an existing account.
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Signing-in-to-an-account)
