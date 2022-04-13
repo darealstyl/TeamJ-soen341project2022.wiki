@@ -1,0 +1,1 @@
+# **Acceptance Tests: Sellers editing products in their inventory**
