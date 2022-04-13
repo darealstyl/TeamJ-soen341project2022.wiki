@@ -1,4 +1,4 @@
-# **Acceptance tests: Core Feature 2. Adding items to the shopping cart.**
+# **2. Acceptance tests for core feature number 2, adding items to the shopping cart.**
 
 ## Success:
 * The user logs into his account
@@ -56,3 +56,5 @@
 * The payment process is not accepted
 * The user cannot buy the products
 * The user is not satisfied with the process.
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-listing-products-in-their-inventory)
