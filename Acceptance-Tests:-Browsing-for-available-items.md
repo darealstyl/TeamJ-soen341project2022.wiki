@@ -1,4 +1,4 @@
-# **Acceptance tests for core feature number 1, browsing for available items.**
+# **1. Acceptance tests for core feature number 1, browsing for available items.**
 
 ## Successful cases:
 1. From the Browsing Page, the user clicks on a product card.
@@ -9,3 +9,5 @@
 
 3. From the Browsing Page, the user enters a query into the search bar and presses the 'Search' button.
    - Expected output: The user will be shown products whose Name, Category or Brand matches the search query (if any exist).
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Adding-items-to-the-shopping-cart)
