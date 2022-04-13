@@ -1,4 +1,4 @@
-# **Acceptance tests for core feature 3, sellers listing products for sale on the application.**
+# **3. Acceptance tests for core feature 3, sellers listing products for sale on the application.**
 
 ## Successful case:
 1. In the website header, the seller who is logged in to their account selects "Product List" in the website header.
@@ -14,3 +14,5 @@
    - Expected output: The newly added product shows up on the Browsing page and its front-store Product Page.
 
 # **Risks/Countermeasures**
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Managing-your-profile)
