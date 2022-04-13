@@ -12,3 +12,7 @@
 ## Unsuccessful case:
 1. A user who is not logged in attempts to access the Profile Page.
    - Output: The user is redirected to the Sign In page.
+
+# **Risks/Countermeasures**
+1. **Risk**: 
+   - **Countermeasure**: 
