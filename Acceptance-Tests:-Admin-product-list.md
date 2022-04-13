@@ -1,4 +1,4 @@
-# **Acceptance Tests: Admin product list**
+# **10. Acceptance Tests: Admin product list**
 
 ## Successful case:
 1. The admin user who is successfully signed in clicks on the Product List link in the header.
@@ -19,3 +19,5 @@
    - Expected output: The user is redirected to the Sign In page.
 
 # **Risks/Countermeasures**
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Selecting-payment-method)
