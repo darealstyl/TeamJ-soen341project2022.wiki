@@ -1,4 +1,4 @@
-# **Acceptance tests for core feature number 4, managing your profile.**
+# **4. Acceptance tests for core feature number 4, managing your profile.**
 
 ## Successful case:
 1. In the website header, the user who is logged in to their account selects "View Your Profile" in the website header.
@@ -14,3 +14,5 @@
    - Output: The user is redirected to the Sign In page.
 
 # **Risks/Countermeasures**
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Signing-up-for-an-account)
