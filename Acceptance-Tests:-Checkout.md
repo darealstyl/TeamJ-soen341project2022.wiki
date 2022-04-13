@@ -1,4 +1,4 @@
-# **Acceptance Tests: Checkout**
+# **12. Acceptance Tests: Checkout**
 
 ## Successful case:
 1. A user who is logged in, and has items in their cart, presses the checkout button from the cart page.
