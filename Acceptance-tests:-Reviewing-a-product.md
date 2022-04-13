@@ -1,4 +1,4 @@
-# **Acceptance Tests: Signing up for an account**
+# **Acceptance Tests: Reviewing a product**
 
 ## Successful case:
 1. From a product page (for which they have not yet left a review), a user who is logged in to their account gives the product a rating and a comment, then presses submit. 
