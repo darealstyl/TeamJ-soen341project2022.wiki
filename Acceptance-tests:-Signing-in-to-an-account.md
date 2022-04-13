@@ -13,3 +13,5 @@
 
 2. The user enters an email and password which do not associated with an account, and presses Sign In.
    - Expected output: The user receives an alert saying that no active account with the given credentials was found, and is able to attempt signing in again.
+
+# **Risks/Countermeasures**
