@@ -1,6 +1,6 @@
 # **Acceptance tests for core feature number 1, browsing for available items.**
 
-## Success cases:
+## Successful cases:
 1. From the Browsing Page, the user clicks on a product card.
    - Expected output: The user is redirected to that product's Product Page.
 
