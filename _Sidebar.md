@@ -25,5 +25,5 @@
 6. [Signing in to an account](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Signing-in-to-an-account)
 7. [Reviewing a product](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Reviewing-a-product)
 8. [Sellers editing products in their inventory](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-editing-products-in-their-inventory)
-9. [Sellers deleting products from their inventory]
+9. [Sellers deleting products from their inventory](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-deleting-products-from-their-inventory)
 10. [Admin product list] 
