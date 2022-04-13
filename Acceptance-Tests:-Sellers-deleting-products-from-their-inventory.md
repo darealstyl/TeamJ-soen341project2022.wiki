@@ -1,0 +1,1 @@
+# **Acceptance Tests: Sellers deleting products from their inventory**
