@@ -1,7 +1,7 @@
 # **Acceptance Tests: Signing up for an account**
 
 ## Successful case:
-1. From a product page (for which they have not yet left a review), a signed-in user gives the product a rating and a comment, then presses submit. 
+1. From a product page (for which they have not yet left a review), a user who is logged in to their account gives the product a rating and a comment, then presses submit. 
    - Expected output: The rating is submitted, the product's Rating and Number of reviews values update automatically.
 
 
