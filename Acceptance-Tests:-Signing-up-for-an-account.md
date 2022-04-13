@@ -37,4 +37,9 @@
 3. The user clicks the Sign Up button, but an account with this email address already exists.
      - Expected output: The user is notified that an account with this email address already exists, and is prompted to try again.
 
+# **Risks/Countermeasures**
+1. Risk: Users using passwords that are too simple and easily guessed is a security risk. 
+   - Countermeasure: The system will prompt the user to write a password until they write a strong password. The strong password will need to be composed of at least 1 capital letter, 1 number and should have a minimum length of 8.
 
+2. Risk: Users trying to create multiple accounts with the same email address would cause inconsistencies with the website functionality.
+   - Countermeasure: The system prompt will not allow the user to register with an email that is attached to an existing account.
