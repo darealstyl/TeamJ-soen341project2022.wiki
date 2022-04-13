@@ -22,5 +22,5 @@
 3. [Sellers listing products on the application](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/acceptance_tests_sellers)
 4. [Managing your profile](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Managing-your-profile)
 5. [Signing up for an account](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Signing-up-for-an-account)
-6. [Signing in to an account]((https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Signing-in-to-an-account))
+6. [Signing in to an account](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Signing-in-to-an-account)
 7. [Reviewing a product](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-tests:-Reviewing-a-product)
