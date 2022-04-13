@@ -14,7 +14,7 @@
 1. The user enters the website and clicks the Sign Up page button.
    - Expected output: The user is redirected to the Sign Up page.
 
-2. The user provides the required information: first name, last name, email address, password, and password confirmation.
+2. The user provides the required information: first name, last name, email address, password, password confirmation, and whether they are signing up for a Seller or Buyer account.
 
 3. The user clicks the Sign Up button, and but their passwords don't match.
      - Expected output: The user is notified that the passwords don't match, and is prompted to try again. 
@@ -23,7 +23,7 @@
 1. The user enters the website and clicks the Sign Up page button.
    - Expected output: The user is redirected to the Sign Up page.
 
-2. The user provides the required information: first name, last name, email address, password, and password confirmation.
+2. The user provides the required information: first name, last name, email address, password, password confirmation, and whether they are signing up for a Seller or Buyer account.
 
 3. The user clicks the Sign Up button, and their password does not meet the security criteria.
      - Expected output: The user is notified that their password is not strong enough, and is prompted to try again. 
@@ -32,10 +32,19 @@
 1. The user enters the website and clicks the Sign Up page button.
    - Expected output: The user is redirected to the Sign Up page.
 
-2. The user provides the required information: first name, last name, email address, password, and password confirmation.
+2. The user provides the required information: first name, last name, email address, password, password confirmation, and whether they are signing up for a Seller or Buyer account.
 
 3. The user clicks the Sign Up button, but an account with this email address already exists.
      - Expected output: The user is notified that an account with this email address already exists, and is prompted to try again.
+
+**Option 4** 
+1. The user enters the website and clicks the Sign Up page button.
+   - Expected output: The user is redirected to the Sign Up page.
+
+2. The user does not fill out all of the required information (first name, last name, email address, password, password confirmation, and whether they are signing up for a Seller or Buyer account).
+
+3. The user clicks the Sign Up button.
+     - Expected output: The user is notified that they must fill out all details in the form, and is prompted to try again.
 
 # **Risks/Countermeasures**
 1. **Risk**: Users using passwords that are too simple and easily guessed is a security risk. 
