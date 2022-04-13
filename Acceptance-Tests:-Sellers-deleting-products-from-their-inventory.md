@@ -1,4 +1,4 @@
-# **Acceptance Tests: Sellers deleting products from their inventory**
+# **9. Acceptance Tests: Sellers deleting products from their inventory**
 
 ## Successful case:
 1. The seller user who is successfully signed in clicks on the Product List link in the header.
@@ -11,3 +11,5 @@
    - Expected output: The selected product is deleted from the database, and removed from all users' carts.
 
 # **Risks/Countermeasures**
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Admin-product-list)
