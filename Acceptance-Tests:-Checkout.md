@@ -24,6 +24,7 @@
 
 2. On the shipping information page, the user enters invalid shipping information and presses next.
      - Expected output: The user is prompted to enter valid shipping information.
+
 **Option 3**
 1. A user who is logged in, and has items in their cart, presses the checkout button from the cart page.
    - Expected output: The user is redirected to a page with a form where they may enter their shipping information.
