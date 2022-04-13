@@ -18,6 +18,16 @@
 1. A user who is not an admin attempts to access the admin product list.
    - Expected output: The user is redirected to the Sign In page.
 
-# **Risks/Countermeasures**
+**Option2**
 
+1. An admin logs into his account 
+2. The admin user clicks on one of the page buttons to navigate to a certain page of the product table.
+3. The admin chooses the product he is interested in .
+4. He checks the details of the product 
+5. The admins decides to remove the product 
+6. He clicks on the button to delete the item 
+7. The item is not deleted
+8. As a result, the product is not deleted and the stocks do not represent the accurate number of products available.
+
+# **Risks/Countermeasures**
 [Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Selecting-payment-method)
