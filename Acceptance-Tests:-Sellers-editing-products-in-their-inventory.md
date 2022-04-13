@@ -1,4 +1,4 @@
-# **Acceptance Tests: Sellers editing products in their inventory**
+# **8. Acceptance Tests: Sellers editing products in their inventory**
 
 ## Successful cases:
 **Option 1**
@@ -25,3 +25,5 @@
    - Expected output: The product's information is not updated in the website database and the seller is redirected to the previous page they were on in the Product List.
 
 # **Risks/Countermeasures**
+
+[Next](https://github.com/darealstyl/TeamJ-soen341project2022/wiki/Acceptance-Tests:-Sellers-deleting-products-from-their-inventory)
